@@ -1,0 +1,4 @@
+interface:
+  display_name: "Franklem Maps"
+  short_description: "Pesquise negócios locais e exporte CSV e JSONL"
+  default_prompt: "Use $franklem-maps para buscar até 10 cafeterias a 2 km do centro de Ribeirão Preto e exportar endereços e notas em CSV."
